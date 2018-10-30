@@ -11,7 +11,18 @@ Go to my.esri/ my organisations and then to the submenu developer.
 * Go to downloads and install each of install executables you downloaded
 * When prompted select the option of using a provisioning file to license the ARCGIS application
 
-# 2. Obtain an ssl certificate from third party authority
-# 3. Link the web adaptor to portal
-# 4. Federate the server in portal
-# 5. Change the ssl default certificate to the external certificate
+# 2. Install IIS in windows server 
+* Open Server Manager and click Manage > Add Roles and Features. Click Next.
+* Select Role-based or feature-based installation and click Next.
+* Select the appropriate server. The local server is selected by default. Click Next.
+* Enable Web Server (IIS) and click Next.
+* No additional features are necessary to install the Web Adaptor, so click Next.
+* On the Web Server Role (IIS) dialog box, click Next.
+* On the Select role services dialog box, verify that the web server components listed below are enabled. Click Next.
+Verify that your settings are correct and click Install.
+When the installation completes, click Close to exit the wizard.
+# 3. Obtain an ssl certificate from third party authority
+Go to 
+# 4. Link the web adaptor to portal
+# 5. Federate the server in portal
+# 6. Change the ssl default certificate to the external certificate
