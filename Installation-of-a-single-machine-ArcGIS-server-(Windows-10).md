@@ -11,9 +11,7 @@ Go to my.esri/ my organisations and then to the submenu developer.
 * Go to downloads and install each of install executables you downloaded
 * When prompted select the option of using a provisioning file to license the ARCGIS application
 
- 
-# 2. Download and install Webadaptor
-# 3. Obtain an ssl certificate from third party authority
-# 4. Link the web adaptor to portal
-# 5. Federate the server in portal
-# 6. Change the ssl default certificate to the external certificate
+# 2. Obtain an ssl certificate from third party authority
+# 3. Link the web adaptor to portal
+# 4. Federate the server in portal
+# 5. Change the ssl default certificate to the external certificate
