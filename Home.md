@@ -7,5 +7,5 @@
 3. Use of the Geoanalytics server
 4. Scaling of the architecture
 5. Maps
-5.1. Creation of a web map
-5.2. Creation of a web application
+6. Creation of a web map
+7. Creation of a web application
