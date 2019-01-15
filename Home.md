@@ -9,3 +9,8 @@
 5. Maps  
 a. Creation of a web map  
 b. Creation of a web application
+
+### OmniSci
+
+1. Summary OmniSci Analytic tools
+2. Connection to external processes
