@@ -22,6 +22,16 @@ Depending on the chart, Immerse can visualize anywhere from one to four measures
 
 # SQL operations
 
+In addition to normal measures, which perform simple aggregation calculations on data, you can create custom measures that perform arbitrary aggregations for any OmniSci supported SQL.
+
+To create a Custom Measure:
+1. Create or edit a chart.
+2. From the Add Measure pop-up, choose Custom SQL Measure.
+3. Enter an Alias for the custom measure.
+4. Enter the SQL aggregation clause in the Custom Measure field.
+5. Click OK.
+
+
 # Graph Filters
 
 # Tools that we can use in Downtown
