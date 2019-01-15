@@ -14,3 +14,6 @@ b. Creation of a web application
 
 1. [Summary OmniSci Analytic tools](https://github.com/GuillermoDowntown/wikidowntownai/wiki/Summary-OmniSci-Analytic-tools)
 2. Connection to external processes
+
+### MVP GUI DowntownAI
+
