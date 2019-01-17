@@ -33,7 +33,14 @@ To create a Custom Measure:
 
 
 # Graph Filters
+You can create several graph filters directly on the user interface by selecting part of the data. Then a filter icon appears on the graph. Clicking on it eliminates the filter.
 
 # Tools that we can use in Downtown
+
+* Point Map: This allows to create the heat map for the clients.
+* Bar Map: This will be useful to control filters like zip codes or demographic data based on number of records
+* Line Map: This allows to define a timeline filter control of the data.
+* Filtered pie chart: we can use this in combination with geofencing to define absolute variable numbers in an area of the map with respect to things like demographic strata, etc.
+
 
  
